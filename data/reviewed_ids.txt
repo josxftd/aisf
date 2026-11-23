@@ -2380,6 +2380,7 @@ mf_forethought
 mf_formal-certification-technologies-for-ai-safety
 mf_formalizing-mathematical-ai-safety-research-in-lean
 mf_formally-verified-autoresearch-for-theoretical-mech-interp
+mf_forward-pass-institute---start-up-costs
 mf_frontier-ai-election-evaluation-framework
 mf_fund-a-fellow-for-the-cooperative-ai-research-fellowship-
 mf_fund-sentinel-for-q4-2024
@@ -2393,6 +2394,7 @@ mf_help-a-bootstrapped-ai-risk-literacy-founder-get-to-paris-ia
 mf_help-the-argentinian-ai-safety-community-grow
 mf_holly-elmore-organizing-people-for-a-frontier-ai-moratorium
 mf_how-can-governments-hedge-against-mass-labour-automation
+mf_how-far-do-instilled-values-generalise-scaling-laws-for-sdf
 mf_how-then-shall-we-live-meaning-in-the-age-of-ai
 mf_human-access-animated-short-series-confronting-ai-threat
 mf_icml-workshop-travel-cross-constitution-drift-in-llm-charact
@@ -2414,6 +2416,7 @@ mf_luthien
 mf_make-alert-happen
 mf_making-gods-post-production-aiming-for-netflix
 mf_making-sure-that-the-code-ai-pushes-to-the-internet-is-safe-
+mf_many-members-one-body
 mf_mapping-neuroscience-and-mechanistic-interpretability-
 mf_mats-100-neel-subliminal-learning
 mf_mechanistic-estimation-of-highly-out-of-distribution-behavio
@@ -2432,6 +2435,7 @@ mf_operating-capital-for-ai-safety-evaluation-infrastructure
 mf_originality-quantification-and-decomposition-of-generalizati
 mf_pandemic-interventions-course---introductory-biosecurity-syl
 mf_pauseai-australia-attendance-pausecon-london
+mf_pauseai-canada-national-expansion--core-operations
 mf_pauseai-local-communities---volunteer-stipends
 mf_pauseai-us-2025-through-q2
 mf_pax-machina
@@ -2447,6 +2451,7 @@ mf_reading-chinas-ai-registry-a-public-monitor
 mf_reducing-risk-in-ai-safety-through-expanding-capacity
 mf_research-into-relative-effects-of-different-pacing-intervent
 mf_research-staff-for-ai-safety-research-projects
+mf_retroactive-funding-agent-glovebox-open-source-sandboxing-fo
 mf_retroactive-presenting-a-poster-at-the-icml-technical-ai-gov
 mf_runway-till-january-amplifys-funding-ask-to-market-ea--ai-sa
 mf_safe-ai-germany-saige
@@ -2472,6 +2477,7 @@ mf_support-the-effective-altruism-community-in-somalia-
 mf_surrogate-base-model-for-mechanistic-interpretability
 mf_synthesizing-standalone-world-models
 mf_systems-that-give-a-damn
+mf_tail-end-films-3-ai-risk-films-for-streaming-by-2027
 mf_talos-institute-eu-ai-policy-career-org-spinning-out-of-trai
 mf_tarbell-center-for-ai-journalism
 mf_testing-and-spreading-messages-to-reduce-ai-x-risk
