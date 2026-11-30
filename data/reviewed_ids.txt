@@ -2317,6 +2317,7 @@ mf_ai-forecasting-and-policy-research-by-the-ai-2027-team
 mf_ai-nutrition-labels-for-everyday-consumers--ai-agents-travel
 mf_ai-policy-work--iaps
 mf_ai-risk-literacy-for-clinicians-building-a-trusted-voice-for
+mf_ai-safety--society-museum-pilot
 mf_ai-safety-atlas-a-live-map-of-everyone-in-ai-safety
 mf_ai-safety-camp-south-africa-condor-camp
 mf_ai-safety-for-builders-hackathon
@@ -2345,6 +2346,7 @@ mf_cadenza-labs-ai-safety-research-group-working-on-own-interpr
 mf_calibration-city
 mf_career-transition-into-ai-control-after-postdoc
 mf_concept-control-in-transformers-with-sparse-concept-anchorin
+mf_constellation-model-genealogy-hackathon
 mf_core-funding-for-pauseai-uk
 mf_course-buyouts-to-work-on-ai-forecasting-evals
 mf_creating-a-better-way-to-compile-to-transformer-architecture
@@ -2384,6 +2386,7 @@ mf_forward-pass-institute---start-up-costs
 mf_frontier-ai-election-evaluation-framework
 mf_fund-a-fellow-for-the-cooperative-ai-research-fellowship-
 mf_fund-sentinel-for-q4-2024
+mf_funding-researcher-on-frontier-ai-governance-inclusive-of-gl
 mf_future-proofing-forecasting-easy-open-source-solution
 mf_general-support-for-saferai
 mf_getting-split-personality-training-ready-for-deployment
@@ -2446,6 +2449,7 @@ mf_poison-training-corpuses-with-stories-of-nice-ai
 mf_postdoc-on-verification-protocols-for-frontier-ai-training
 mf_precautionary-agi-governance
 mf_prediction-of-inoculation-prompt-side-effects
+mf_presenting-spec-gap-and-connecting-with-ai-safety-researcher
 mf_preserving-the-human-veto
 mf_reading-chinas-ai-registry-a-public-monitor
 mf_reducing-risk-in-ai-safety-through-expanding-capacity
@@ -2453,6 +2457,7 @@ mf_research-into-relative-effects-of-different-pacing-intervent
 mf_research-staff-for-ai-safety-research-projects
 mf_retroactive-funding-agent-glovebox-open-source-sandboxing-fo
 mf_retroactive-presenting-a-poster-at-the-icml-technical-ai-gov
+mf_robustifying-alignment-techniques-to-survive-rlvr-and-contin
 mf_runway-till-january-amplifys-funding-ask-to-market-ea--ai-sa
 mf_safe-ai-germany-saige
 mf_safelybio-customer-screening-for-dna-synthesis-providers
@@ -2471,6 +2476,7 @@ mf_split-personality-training
 mf_stress-testing-alignment-auditing-methods-of-auditbench
 mf_student-organizing-program-for-humans-in-control
 mf_supplementing-summer-program-for-applied-rationality-and-cog
+mf_support-a-second-year-of-tiat
 mf_support-riesgos-catastroficos-globales
 mf_support-the-ai-policy-institute-for-agi-preparedness-polling
 mf_support-the-effective-altruism-community-in-somalia-
