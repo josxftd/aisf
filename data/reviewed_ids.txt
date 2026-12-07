@@ -686,6 +686,7 @@ cg_fefd91e71daf
 cg_ff25bd00542a
 cg_ff6fb7a0dd4b
 cg_ff9b41ea069a
+cg_t_000692a99acc
 cg_t_002dd21f4aa8
 cg_t_0060f68d0532
 cg_t_00a4e1fa8c38
@@ -768,6 +769,7 @@ cg_t_18260d0ae23c
 cg_t_1857ae8e9340
 cg_t_187253aead40
 cg_t_1889d6922a8c
+cg_t_18af197f7577
 cg_t_194437d29689
 cg_t_1965730092b4
 cg_t_1982423a239b
@@ -917,6 +919,7 @@ cg_t_40c8d7fafb4f
 cg_t_42bed27a294b
 cg_t_42d277a4a143
 cg_t_4369efe3e919
+cg_t_43cb3fdd0ec0
 cg_t_43eaeb1ce7c8
 cg_t_440fb439c2d8
 cg_t_44468ec138e2
@@ -1194,6 +1197,7 @@ cg_t_9a0b78865c12
 cg_t_9a419807b5c2
 cg_t_9aa0fc62c258
 cg_t_9ad6cf95b935
+cg_t_9b26b0db2c64
 cg_t_9b42645e2105
 cg_t_9b4af5c470b4
 cg_t_9b60d8e3f592
@@ -1343,6 +1347,7 @@ cg_t_c5c82b12ee14
 cg_t_c5d1581fd86f
 cg_t_c5d3578e8b1b
 cg_t_c64b2d2ae38b
+cg_t_c64d7c4e8583
 cg_t_c6c4fa014f17
 cg_t_c6e00f970db0
 cg_t_c6f0fcc35826
@@ -1392,9 +1397,11 @@ cg_t_d2efa2de3cbb
 cg_t_d2f3c24db9b6
 cg_t_d3169e14e0d9
 cg_t_d3282e530feb
+cg_t_d32af23fa93c
 cg_t_d34502eaf955
 cg_t_d3909b019fd5
 cg_t_d437bf089656
+cg_t_d445d5b906e4
 cg_t_d45013a064d4
 cg_t_d504ef98bc8b
 cg_t_d5e5273f5332
@@ -2332,6 +2339,7 @@ mf_alignment-is-hard
 mf_alignment-target-analysis
 mf_ambitious-ai-alignment-seminar
 mf_apollo-research-scale-up-interpretability--behavioral-model-
+mf_arbor--using-ai-to-restore-nature-worldwide
 mf_artificial-selves
 mf_asterisk-ai-blogging-fellowship
 mf_athena-20
@@ -2347,6 +2355,7 @@ mf_calibration-city
 mf_career-transition-into-ai-control-after-postdoc
 mf_concept-control-in-transformers-with-sparse-concept-anchorin
 mf_constellation-model-genealogy-hackathon
+mf_coordinal-research-accelerating-the-research-of-safely-deplo
 mf_core-funding-for-pauseai-uk
 mf_course-buyouts-to-work-on-ai-forecasting-evals
 mf_creating-a-better-way-to-compile-to-transformer-architecture
@@ -2402,6 +2411,7 @@ mf_how-then-shall-we-live-meaning-in-the-age-of-ai
 mf_human-access-animated-short-series-confronting-ai-threat
 mf_icml-workshop-travel-cross-constitution-drift-in-llm-charact
 mf_ilina-junior-research-fellowship
+mf_immanentize-the-es-corporaton
 mf_implicit-planning-in-llms-paper
 mf_independent-researcher
 mf_inspect-evals
@@ -2442,6 +2452,7 @@ mf_pauseai-canada-national-expansion--core-operations
 mf_pauseai-local-communities---volunteer-stipends
 mf_pauseai-us-2025-through-q2
 mf_pax-machina
+mf_phd-application-fees-for-an-ai-safety-researcher-neurips-202
 mf_pibbss---affiliate-program-funding-6-months-6-affiliates-or-
 mf_pilot-for-new-benchmark-by-epoch-ai
 mf_play-money-prediction-markets
