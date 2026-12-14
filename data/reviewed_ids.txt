@@ -2307,6 +2307,7 @@ eaf_reczPJqd7K4cfPlHg
 eaf_reczadzscWZRPcvrP
 eaf_reczhqHwcDaHO4Jrx
 mf_-arena-and-adversarial-multi-agent-vla-interpretability
+mf_1-month-full-time-contributing-software-to-inspect
 mf_10th-edition-of-ai-safety-camp
 mf_12th-edition-of-ai-safety-camp
 mf_3-months-career-transition-into-ai-safety-research--software
@@ -2329,6 +2330,7 @@ mf_ai-safety-atlas-a-live-map-of-everyone-in-ai-safety
 mf_ai-safety-camp-south-africa-condor-camp
 mf_ai-safety-for-builders-hackathon
 mf_ai-safety-hong-kong-aishk
+mf_ai-safety-hub-nigeria
 mf_ai-safety-nepal
 mf_ai-safety-reading-group-at-metauni
 mf_ai-scam-research-targeting-seniors-
@@ -2380,6 +2382,7 @@ mf_exploring-feature-interactions-in-transformer-llms-through-s
 mf_exploring-novel-research-directions-in-prosaic-ai-alignment
 mf_faithful-preference-learning--cognitively-aligned-post-train
 mf_fatebook-and-quantified-intuitions
+mf_financial-support-for-ntu-ai-safety-organizers
 mf_finding-and-defending-the-attention-circuits-that-make-llms-
 mf_finishing-a-video-on-the-google-deepmind-hunger-strike
 mf_finishing-the-sb-1047-documentary-in-6-weeks
@@ -2455,6 +2458,7 @@ mf_pax-machina
 mf_phd-application-fees-for-an-ai-safety-researcher-neurips-202
 mf_pibbss---affiliate-program-funding-6-months-6-affiliates-or-
 mf_pilot-for-new-benchmark-by-epoch-ai
+mf_plasu-ai-safety-hub--
 mf_play-money-prediction-markets
 mf_poison-training-corpuses-with-stories-of-nice-ai
 mf_postdoc-on-verification-protocols-for-frontier-ai-training
