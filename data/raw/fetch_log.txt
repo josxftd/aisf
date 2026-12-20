@@ -1,7 +1,7 @@
-run 2026-12-14T08:57:12Z
+run 2026-12-20T23:14:34Z
 coefficient-giving OK 200 text/csv bytes=2022871
 ea-funds OK 200 text/csv bytes=300352
 sff OK 200 pages=14
-manifund OK 200 bytes=744106
-trace OK 200 bytes=1756415
+manifund OK 200 bytes=603277
+trace OK 200 bytes=1886085
 candidates OK rows=1430
