@@ -795,6 +795,7 @@ cg_t_1f025ec61497
 cg_t_1f1f1d206a4a
 cg_t_1f6959d77c76
 cg_t_1f7fa125803a
+cg_t_1f7fce5686e8
 cg_t_200caf13165d
 cg_t_20112c6fbb35
 cg_t_2089fa040619
@@ -922,6 +923,7 @@ cg_t_4369efe3e919
 cg_t_43cb3fdd0ec0
 cg_t_43eaeb1ce7c8
 cg_t_440fb439c2d8
+cg_t_4428b68a0446
 cg_t_44468ec138e2
 cg_t_4487a32ba7f0
 cg_t_44afad4ad24f
@@ -981,6 +983,7 @@ cg_t_57074613480c
 cg_t_5757f4a7daa4
 cg_t_57600991c910
 cg_t_585983126b30
+cg_t_58643b229c30
 cg_t_586cbf1ade68
 cg_t_589a07517796
 cg_t_58a8b2a9a025
@@ -1028,6 +1031,7 @@ cg_t_66858ace4ab6
 cg_t_66ab43bce740
 cg_t_675f8ca9764b
 cg_t_6769085cdd5c
+cg_t_67cab865adcb
 cg_t_68091fa966ef
 cg_t_6831087cd329
 cg_t_68b91995f3ec
@@ -1139,6 +1143,7 @@ cg_t_86a238355f0f
 cg_t_86c4a2bc8fc7
 cg_t_871d5953f032
 cg_t_8729800d8f2b
+cg_t_87645a35d520
 cg_t_877b23b8c60b
 cg_t_884a369da4de
 cg_t_885d34e991e0
@@ -1216,6 +1221,7 @@ cg_t_9ecf0833243b
 cg_t_9ed90ddeaacc
 cg_t_9f134c907150
 cg_t_9f803931f6f4
+cg_t_9f8a2b15be78
 cg_t_9fd09f7ee9c9
 cg_t_a05cb549d5d1
 cg_t_a06297f96a9a
@@ -1244,6 +1250,7 @@ cg_t_a56d4c869d6a
 cg_t_a58ad0e47273
 cg_t_a6c6f56515d6
 cg_t_a6c783409e27
+cg_t_a75b3e8da81a
 cg_t_a78480c9ad54
 cg_t_a8355afa23fa
 cg_t_a84f7377c016
@@ -1427,6 +1434,7 @@ cg_t_da34ab3656b0
 cg_t_da8c254c1c8d
 cg_t_db8c98ad1813
 cg_t_db8e41be2f17
+cg_t_dbe2bc455e0b
 cg_t_dbed9e6bdf45
 cg_t_dc16974ec637
 cg_t_dc6718980806
@@ -1437,6 +1445,7 @@ cg_t_dd1c9e3de66c
 cg_t_dd2eb0b1f52f
 cg_t_ddd4e10c9bff
 cg_t_de2278740131
+cg_t_de4c86df0d79
 cg_t_defa9a706883
 cg_t_df7bad2c3e13
 cg_t_df8a6b6ee6b6
@@ -2333,6 +2342,7 @@ mf_ai-safety-hong-kong-aishk
 mf_ai-safety-hub-nigeria
 mf_ai-safety-nepal
 mf_ai-safety-reading-group-at-metauni
+mf_ai-scam-research-targeting-seniors
 mf_ai-scam-research-targeting-seniors-
 mf_ai-security-startup-accelerator-batch-2
 mf_aianimal-observatory
@@ -2354,6 +2364,7 @@ mf_benchmarking-and-comparing-different-evaluation-awareness-me
 mf_biorag-guard-poisoning-evals-for-biological-ai-agents
 mf_cadenza-labs-ai-safety-research-group-working-on-own-interpr
 mf_calibration-city
+mf_can-we-still-afford-not-to-use-ai
 mf_career-transition-into-ai-control-after-postdoc
 mf_concept-control-in-transformers-with-sparse-concept-anchorin
 mf_constellation-model-genealogy-hackathon
@@ -2501,6 +2512,7 @@ mf_systems-that-give-a-damn
 mf_tail-end-films-3-ai-risk-films-for-streaming-by-2027
 mf_talos-institute-eu-ai-policy-career-org-spinning-out-of-trai
 mf_tarbell-center-for-ai-journalism
+mf_temptandum-est
 mf_testing-and-spreading-messages-to-reduce-ai-x-risk
 mf_testing-failure-modes-of-debate-style-ai-control-schemes-tew
 mf_the-ai-governance-archive-taiga-t9r8c28q3r
@@ -2513,6 +2525,7 @@ mf_token-taxes-as-a-mechanism-for-reducing-ai-driven-power-conc
 mf_toward-a-superhuman-open-ended-alignment-auditor
 mf_towards-shared-ai-compute-infrastructure
 mf_train-llms-in-introspection-and-honesty
+mf_transitioning-back-into-ai-safety-after-ais-startups-writing
 mf_transluce-fund-scalable-democratic-oversight-of-ai
 mf_travel-for-undergrad-to-present-first-author-ai-security-pap
 mf_travel-grant-to-attend-haaiss-prague-2026
